@@ -2,6 +2,19 @@
   "version": 1,
   "items": [
     {
+      "id": "backup-viewer-desktop",
+      "kind": "announcement",
+      "title": {
+        "zh-Hant": "在電腦上回看備份筆記",
+        "en": "Browse your backed-up notes on a computer"
+      },
+      "body": {
+        "zh-Hant": "新增「備份筆記工具」，可以在電腦瀏覽器中查看、搜尋與篩選 Spark Note 備份，並將篩選結果儲存為 PDF。\n\n1. 在 App 的設定中匯出備份 JSON。\n2. 將備份檔傳到電腦，開啟下方工具網址。\n3. 選擇備份檔，即可開始查看筆記；需要 PDF 時，點「匯出 PDF」，再於列印視窗選擇儲存為 PDF。\n\n這是備份檢視工具，不會將電腦上的操作同步回 App。檔案只在瀏覽器分頁中讀取，不會上傳或修改原檔。\n\nhttps://zzzisss.github.io/zis_tech/spark_note/backup-viewer.html",
+        "en": "The new Backup Viewer lets you browse, search, and filter a Spark Note backup in a computer browser, then save the filtered notes as a PDF.\n\n1. Export a backup JSON file from Settings in the app.\n2. Transfer the backup file to your computer and open the tool below.\n3. Select the file to browse your notes. For a PDF, choose “匯出 PDF” (Export PDF), then save as PDF in the print dialog.\n\nThis tool views a backup; actions on your computer do not sync back to the app. The file is read only in the browser tab and is not uploaded or modified. The tool currently has a Chinese interface.\n\nhttps://zzzisss.github.io/zis_tech/spark_note/backup-viewer.html"
+      },
+      "publishedAt": "2026-12-04T19:45:00+08:00"
+    },
+    {
       "id": "spark-note-1.1.5",
       "kind": "update",
       "title": {
@@ -14,90 +27,6 @@
       },
       "publishedAt": "2026-10-27T14:54:52Z",
       "minimumAppVersion": "1.1.5"
-    },
-    {
-      "id": "spark-note-1.1.4",
-      "kind": "update",
-      "title": {
-        "zh-Hant": "1.1.4：時間軸分類與 Spark Note Pro",
-        "en": "1.1.4: Timeline filters and Spark Note Pro"
-      },
-      "body": {
-        "zh-Hant": "- 時間軸新增分類篩選。\n- 優化設定頁面與進入全螢幕的判定。\n- 修正部分提示文字。\n- Spark Note Pro 上線，提供 Pro 主題色與可選的私人 iCloud 跨裝置同步。",
-        "en": "- Added Box filters to Timeline.\n- Improved Settings and the transition to the full-screen editor.\n- Refined in-app messages.\n- Introduced Spark Note Pro, with Pro theme colors and optional private iCloud sync across devices."
-      },
-      "publishedAt": "2026-09-11T17:20:55Z",
-      "minimumAppVersion": "1.1.4"
-    },
-    {
-      "id": "spark-note-1.1.3",
-      "kind": "update",
-      "title": {
-        "zh-Hant": "1.1.3：主畫面小工具",
-        "en": "1.1.3: Home Screen widgets"
-      },
-      "body": {
-        "zh-Hant": "- 新增主畫面小工具。\n- 優化新手引導。\n- 優化標題點擊動畫。",
-        "en": "- Added Home Screen widgets.\n- Improved onboarding.\n- Refined the title tap animation."
-      },
-      "publishedAt": "2026-08-04T16:23:10Z",
-      "minimumAppVersion": "1.1.3"
-    },
-    {
-      "id": "spark-note-1.1.2",
-      "kind": "update",
-      "title": {
-        "zh-Hant": "1.1.2：分類與操作細節",
-        "en": "1.1.2: Boxes and interaction refinements"
-      },
-      "body": {
-        "zh-Hant": "- 調整新增分類的排列順序。\n- 優化星號收藏邏輯。\n- 調整 Boxes 文字輸入框。\n- 更新示範內容。",
-        "en": "- Adjusted the ordering of newly created Boxes.\n- Improved favorite-star behavior.\n- Refined the text input in Boxes.\n- Updated the demo content."
-      },
-      "publishedAt": "2026-07-21T16:45:53Z",
-      "minimumAppVersion": "1.1.2"
-    },
-    {
-      "id": "spark-note-1.1.1",
-      "kind": "update",
-      "title": {
-        "zh-Hant": "1.1.1：深色模式",
-        "en": "1.1.1: Dark mode"
-      },
-      "body": {
-        "zh-Hant": "- 新增深色模式。\n- 優化新手引導流程。\n- 改善長文編輯、首頁輸入框與啟動畫面。",
-        "en": "- Added dark mode.\n- Improved the onboarding flow.\n- Refined long-note editing, the Home input field, and the launch screen."
-      },
-      "publishedAt": "2026-06-26T19:15:12Z",
-      "minimumAppVersion": "1.1.1"
-    },
-    {
-      "id": "spark-note-1.0.1",
-      "kind": "update",
-      "title": {
-        "zh-Hant": "1.0.1：新手引導與里程碑",
-        "en": "1.0.1: Onboarding and milestones"
-      },
-      "body": {
-        "zh-Hant": "- 加入新手引導。\n- 加入里程碑提示。\n- 優化設定頁面顯示。",
-        "en": "- Added onboarding.\n- Added milestone messages.\n- Refined the Settings layout."
-      },
-      "publishedAt": "2026-06-05T22:23:52Z",
-      "minimumAppVersion": "1.0.1"
-    },
-    {
-      "id": "spark-note-1.0.0",
-      "kind": "update",
-      "title": {
-        "zh-Hant": "1.0.0：Spark Note 首次推出",
-        "en": "1.0.0: The first release of Spark Note"
-      },
-      "body": {
-        "zh-Hant": "Spark Note 首次推出，為隨手留下的想法保留一個地方。",
-        "en": "The first release of Spark Note. A place to capture thoughts as they come."
-      },
-      "publishedAt": "2026-06-04T09:07:23Z",
-      "minimumAppVersion": "1.0.0"
     },
     {
       "id": "quick-capture-widget",
