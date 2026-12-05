@@ -2,6 +2,20 @@
   "version": 1,
   "items": [
     {
+      "id": "spark-note-1.1.6",
+      "kind": "update",
+      "title": {
+        "zh-Hant": "1.1.6：Widget 教學、閱讀設定與首購優惠",
+        "en": "1.1.6: Widget Guide, Reading Options, and Welcome Offer"
+      },
+      "body": {
+        "zh-Hant": "新增桌面 Widget 圖文教學，可從「最新消息」直接開啟。現在也能調整筆記字體大小。設定的「管理」頁新增「最新消息」，提供未讀提示、一鍵標記全部已讀與手動重新整理。符合資格的新用戶首次開啟 App 後，可享 72 小時首購優惠。",
+        "en": "A new illustrated guide helps you add and set up Spark Note widgets, and you can open it directly from Latest News. You can now adjust note text size. Latest News is available under Settings > Manage, with unread indicators, one-tap mark all as read, and manual refresh. Eligible new users can enjoy a one-time purchase offer within 72 hours of first opening the app."
+      },
+      "publishedAt": "2026-12-05T00:00:00+08:00",
+      "minimumAppVersion": "1.1.6"
+    },
+    {
       "id": "backup-viewer-desktop",
       "kind": "announcement",
       "title": {
