@@ -6,20 +6,20 @@
     <title>Dice Box｜TRPG 與桌遊的擲骰夥伴</title>
     <meta
       name="description"
-      content="用 Dice Box 在 iPhone 擲 D4 到 D100 骰子、收藏常用公式並回看擲骰紀錄。支援輕點與搖動擲骰、Deck 分類、八種骰色及 Collection 手動備份。"
+      content="Dice Box 是 iPhone 3D 擲骰工具，支援 D4 到 D100、最多 100 顆骰子、公式收藏與 Deck 管理。可回看紀錄、自訂骰色，並以 Pro 手動備份 Collection。"
     />
     <link rel="canonical" href="https://zzzisss.github.io/zis_tech/dice_box/index.html" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="zh_TW" />
     <meta property="og:site_name" content="zis tech" />
     <meta property="og:title" content="Dice Box｜TRPG 與桌遊的擲骰夥伴" />
-    <meta property="og:description" content="擲 D4 到 D100 骰子、收藏常用公式並回看結果。支援 Deck 分類、八種骰色與 Collection 手動備份。" />
+    <meta property="og:description" content="用 3D 骰子擲 D4 到 D100，每次最多 100 顆。收藏公式、整理 Deck、回看紀錄，並自訂骰色與手動備份 Collection。" />
     <meta property="og:url" content="https://zzzisss.github.io/zis_tech/dice_box/index.html" />
     <meta property="og:image" content="https://zzzisss.github.io/zis_tech/dice_box/app_icon_ios.png" />
     <meta property="og:image:alt" content="Dice Box App 圖示" />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="Dice Box｜iPhone 桌遊擲骰工具" />
-    <meta name="twitter:description" content="擲骰、收藏公式、回看紀錄，讓桌遊與 TRPG 的下一回合保持順暢。" />
+    <meta name="twitter:description" content="3D 擲骰、公式與 Deck 管理、擲骰紀錄及骰色自訂，陪你進行桌遊與 TRPG。" />
     <meta name="twitter:image" content="https://zzzisss.github.io/zis_tech/dice_box/app_icon_ios.png" />
     <link rel="icon" type="image/png" href="./app_icon_ios.png" />
     <link rel="stylesheet" href="../site.css" />
@@ -46,6 +46,15 @@
           <h1 id="app-title">Dice Box</h1>
           <p class="app-lede">選擇骰型、擲出結果，讓桌遊與角色扮演的節奏不中斷。</p>
         </div>
+        <a
+          class="app-qr-card"
+          href="https://apps.apple.com/tw/app/dice-box-roll-collect/id6818673497"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="Open Dice Box on the App Store"
+        >
+          <img src="./qrcode.png" alt="Dice Box App Store QR code" />
+        </a>
       </section>
 
       <section class="app-summary" aria-label="Dice Box summary">
@@ -56,8 +65,8 @@
         </div>
         <div>
           <p class="section-label">Keep</p>
-          <p>Your Log and saved formulas stay on your device for the next session.</p>
-          <p class="zh-copy" lang="zh-Hant">擲骰紀錄與收藏公式保存在裝置上，下次打開仍可使用。</p>
+          <p>Your Collection, Log, and preferences stay on your device. No account or automatic cloud sync is required.</p>
+          <p class="zh-copy" lang="zh-Hant">收藏、擲骰紀錄與偏好設定保存在裝置上，不需要帳號，也沒有自動雲端同步。</p>
         </div>
       </section>
 
@@ -71,25 +80,49 @@
         <article class="app-feature-row">
           <div class="feature-number">01</div>
           <div>
-            <h2>Roll</h2>
-            <p>Roll D4 through D100 dice. See up to ten dice on screen while every die counts toward the result.</p>
-            <p class="zh-copy" lang="zh-Hant">支援 D4 到 D100。畫面最多顯示十顆骰子，超過十顆也會完整計入結果。</p>
+            <h2>Roll in 3D</h2>
+            <p>Choose D4 through D100, set a count and modifier, or enter a formula. Roll up to 100 dice with an automatic total; up to ten appear on screen.</p>
+            <p class="zh-copy" lang="zh-Hant">選擇 D4 到 D100、設定顆數與修正值，或輸入公式。每次最多擲 100 顆並自動計算總和，畫面最多呈現十顆。</p>
           </div>
         </article>
         <article class="app-feature-row">
           <div class="feature-number">02</div>
           <div>
-            <h2>Log</h2>
-            <p>Revisit past results and tap a record to bring its formula back without rolling.</p>
-            <p class="zh-copy" lang="zh-Hant">回看過去的結果；點選紀錄可帶回算式，不會立即重新擲骰。</p>
+            <h2>Tap, shake, and listen</h2>
+            <p>Roll with a tap or a shake. With animation on, hold briefly and release for a stronger throw. Landing sounds and a maximum-roll effect are optional.</p>
+            <p class="zh-copy" lang="zh-Hant">輕點或搖動手機即可擲骰；開啟動畫時，稍微按住再放開可擲得更有力。落地音效與滿點效果都可選擇開關。</p>
           </div>
         </article>
         <article class="app-feature-row">
           <div class="feature-number">03</div>
           <div>
-            <h2>Collection</h2>
-            <p>Save a frequently used formula with one die type, a name, and an optional note.</p>
-            <p class="zh-copy" lang="zh-Hant">替常用的單一骰型公式命名，並可加上備註收藏。</p>
+            <h2>Collection and Decks</h2>
+            <p>Save formulas with names and notes. Create, rename, and reorder Decks, then tap a saved formula to load it for your next roll.</p>
+            <p class="zh-copy" lang="zh-Hant">收藏公式、名稱與備註；建立、重新命名及排序 Deck，點選收藏公式即可帶回擲骰畫面。</p>
+          </div>
+        </article>
+        <article class="app-feature-row">
+          <div class="feature-number">04</div>
+          <div>
+            <h2>Log</h2>
+            <p>Revisit past results and tap a record to bring its formula back without rolling again.</p>
+            <p class="zh-copy" lang="zh-Hant">回看過去的結果；點選紀錄可帶回原算式，不會立即重新擲骰。</p>
+          </div>
+        </article>
+        <article class="app-feature-row">
+          <div class="feature-number">05</div>
+          <div>
+            <h2>Make it yours</h2>
+            <p>Choose light, dark, or system appearance. Dice Box supports five languages and eight dice colors.</p>
+            <p class="zh-copy" lang="zh-Hant">選擇淺色、深色或跟隨系統外觀。Dice Box 支援五種語言與八種骰色。</p>
+          </div>
+        </article>
+        <article class="app-feature-row">
+          <div class="feature-number">06</div>
+          <div>
+            <h2>Dice Box Pro</h2>
+            <p>One optional purchase removes banner ads, unlocks all dice colors, and enables manual Collection JSON export and import. Backups include Decks, formulas, and notes, not Log or settings.</p>
+            <p class="zh-copy" lang="zh-Hant">Pro 為選購的一次性買斷，可移除橫幅廣告、解鎖全部骰色，並手動匯出與匯入 Collection JSON。備份包含 Deck、公式與備註，不含 Log 或設定。</p>
           </div>
         </article>
       </section>
