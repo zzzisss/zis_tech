@@ -9,8 +9,8 @@
         "en": "Browse your backed-up notes on a computer"
       },
       "body": {
-        "zh-Hant": "新增網頁版「備份筆記工具」，可以在電腦瀏覽器中查看、搜尋與篩選 Spark Note 的 JSON 備份檔案，並將篩選結果儲存為 PDF。\n\n這是備份檢視工具，不會將電腦上的操作同步回 App。檔案只在瀏覽器分頁中讀取，不會上傳或修改原始檔案。\n\nhttps://zzzisss.github.io/zis_tech/spark_note/backup-viewer.html",
-        "en": "The new Backup Viewer lets you browse, search, and filter a Spark Note backup in a computer browser, then save the filtered notes as a PDF.\n\n1. Export a backup JSON file from Settings in the app.\n2. Transfer the backup file to your computer and open the tool below.\n3. Select the file to browse your notes. For a PDF, choose “匯出 PDF” (Export PDF), then save as PDF in the print dialog.\n\nThis tool views a backup; actions on your computer do not sync back to the app. The file is read only in the browser tab and is not uploaded or modified. The tool currently has a Chinese interface.\n\nhttps://zzzisss.github.io/zis_tech/spark_note/backup-viewer.html"
+        "zh-Hant": "新增網頁版「備份筆記工具」，可以在電腦瀏覽器中查看、搜尋與篩選 Spark Note 的 JSON 備份檔案，並將篩選結果儲存為 PDF。\n\n這是備份檢視工具，不會將電腦上的操作同步回 App。檔案只在瀏覽器分頁中讀取，不會上傳或修改原始檔案。",
+        "en": "The new Backup Viewer lets you browse, search, and filter a Spark Note backup in a computer browser, then save the filtered notes as a PDF.\n\n1. Export a backup JSON file from Settings in the app.\n2. Transfer the backup file to your computer and open the tool below.\n3. Select the file to browse your notes. For a PDF, choose “匯出 PDF” (Export PDF), then save as PDF in the print dialog.\n\nThis tool views a backup; actions on your computer do not sync back to the app. The file is read only in the browser tab and is not uploaded or modified. The tool currently has a Chinese interface."
       },
       "publishedAt": "2026-12-04T19:45:00+08:00"
     },
