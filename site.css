@@ -222,10 +222,10 @@ main {
 .coming-soon {
   border: 1px solid #e6e6e2;
   border-radius: 2px;
-  padding: 5px 10px;
+  padding: 8px 12px;
   color: var(--soft);
   font-size: 12px;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   white-space: nowrap;
 }
@@ -1168,8 +1168,8 @@ ul {
     border-top: 1px solid var(--soft-line);
   }
 
-  .spark-row .text-link {
-    padding: 6px 0;
+  .spark-row .primary-link {
+    padding: 10px 14px;
   }
 
   .garmin-banner {
