@@ -31,11 +31,14 @@ zis_tech/
    ├─ index.html
    ├─ privacy.html
    └─ support.html
+└─ garmin/
+   ├─ index.html
+   └─ privacy.html
 ```
 
 ## App pages
 
-- `index.html`: minimal app entry page
+- `index.html`: minimal app entry page (or shared Garmin watch-faces catalog in `garmin/`)
 - `privacy.html`: public privacy policy URL for store review
 - `support.html`: public support URL for store review and users
 - `spark_note/backup-viewer.html`: local-only viewer for Spark Note JSON backups (version 1), with browser PDF export of the current filtered notes
