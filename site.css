@@ -219,6 +219,99 @@ main {
   color: #777777;
 }
 
+.coming-soon {
+  border: 1px solid #e6e6e2;
+  border-radius: 2px;
+  padding: 5px 10px;
+  color: var(--soft);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.garmin-entry {
+  margin-top: 36px;
+}
+
+.garmin-entry .section-label {
+  margin-bottom: 12px;
+}
+
+.garmin-banner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 20px;
+  align-items: center;
+  padding: 18px;
+  border: 1px solid var(--soft-line);
+  border-radius: 7px;
+  background: #fcfcfc;
+  transition: border-color 120ms ease;
+}
+
+.garmin-banner:hover,
+.garmin-banner:focus-visible {
+  border-color: var(--soft);
+}
+
+.garmin-banner-thumbs {
+  display: flex;
+}
+
+.garmin-banner-thumbs img {
+  width: 64px;
+  height: 64px;
+  border: 2px solid #fcfcfc;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--soft-line);
+  object-fit: cover;
+}
+
+.garmin-banner-thumbs img + img {
+  margin-left: -14px;
+}
+
+.garmin-banner-thumbs img.pixel {
+  image-rendering: pixelated;
+}
+
+.garmin-banner-main {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.garmin-banner-title {
+  font-size: 22px;
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+.garmin-banner-text {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.brand-home .garmin-banner-text.zh-copy {
+  margin: 0;
+  font-size: 13px;
+}
+
+.garmin-banner-cta {
+  border-bottom: 1px solid var(--text);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .garmin-banner {
+    transition: none;
+  }
+}
+
 .hero-kicker,
 .section-label {
   margin: 0 0 14px;
@@ -496,7 +589,7 @@ ul {
 
 .spark-row {
   display: grid;
-  grid-template-columns: 44px 68px minmax(0, 1fr) auto;
+  grid-template-columns: 52px 68px minmax(0, 1fr) auto;
   gap: 18px;
   align-items: center;
   min-height: 128px;
@@ -507,13 +600,16 @@ ul {
 }
 
 .spark-row:not(:has(.actions)) {
-  grid-template-columns: 44px 68px minmax(0, 1fr);
+  grid-template-columns: 52px 68px minmax(0, 1fr);
 }
 
 .spark-row-number {
-  color: var(--soft);
-  font-size: 12px;
-  letter-spacing: 0.18em;
+  color: #a3a39c;
+  font-size: 26px;
+  font-weight: 300;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
 }
 
 .spark-row .app-mark {
@@ -561,7 +657,7 @@ ul {
 
 .brand-home .zh-copy {
   margin-top: -4px;
-  color: #747474;
+  color: #7a7a7a;
   font-size: 13px;
   line-height: 1.72;
   letter-spacing: 0.01em;
@@ -578,10 +674,10 @@ ul {
 }
 
 .tag-row span {
-  border: 1px solid var(--soft-line);
+  border: 1px solid #e6e6e2;
   border-radius: 2px;
-  padding: 5px 8px;
-  color: var(--muted);
+  padding: 4px 8px;
+  color: var(--soft);
   font-size: 11px;
 }
 
@@ -978,6 +1074,10 @@ ul {
     grid-column: 2;
     justify-content: flex-start;
   }
+
+  .spark-row .actions {
+    grid-column: auto;
+  }
 }
 
 @media (max-width: 720px) {
@@ -1031,6 +1131,59 @@ ul {
 
   .brand-home .spark-hero h1 {
     font-size: 27px;
+  }
+
+  .garmin-page .app-doc-title h1 {
+    font-size: 27px;
+  }
+
+  .spark-row,
+  .spark-row:not(:has(.actions)) {
+    grid-template-columns: 58px minmax(0, 1fr);
+    grid-template-areas:
+      "mark num"
+      "main main"
+      "act act";
+    gap: 14px;
+    min-height: 0;
+    padding: 16px;
+  }
+
+  .spark-row .app-mark {
+    grid-area: mark;
+  }
+
+  .spark-row .spark-row-number {
+    grid-area: num;
+    justify-self: end;
+  }
+
+  .spark-row .product-main {
+    grid-area: main;
+  }
+
+  .spark-row .actions {
+    grid-area: act;
+    padding-top: 12px;
+    border-top: 1px solid var(--soft-line);
+  }
+
+  .spark-row .text-link {
+    padding: 6px 0;
+  }
+
+  .garmin-banner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    padding: 16px;
+  }
+
+  .garmin-banner-cta {
+    justify-self: start;
+  }
+
+  .garmin-entry {
+    margin-top: 28px;
   }
 
   .spark-row .actions {
@@ -1147,21 +1300,54 @@ ul {
 }
 
 /* Garmin watch faces page */
+.garmin-page .app-doc-title h1 {
+  max-width: 600px;
+  font-size: clamp(27px, 3.4vw, 40px);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  font-weight: 720;
+}
+
 .garmin-page .app-doc-hero {
   grid-template-columns: minmax(0, 1fr);
   gap: 0;
 }
 
+.garmin-page .app-doc-title h1 span {
+  display: block;
+  margin-top: 12px;
+  color: #777777;
+  font-size: clamp(15px, 1.6vw, 18px);
+  line-height: 1.6;
+  letter-spacing: 0;
+  font-weight: 400;
+}
+
 .garmin-page .app-doc-title .zh-copy {
   margin: 4px 0 0;
+  color: #7a7a7a;
+  font-size: 13px;
+  line-height: 1.72;
+}
+
+.garmin-page .app-doc-title .app-lede {
+  margin-top: 14px;
+  color: var(--muted);
+}
+
+.garmin-page .app-doc-hero {
+  padding-bottom: 36px;
 }
 
 .garmin-page .app-doc-summary {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 40px;
-  margin-top: 36px;
+  gap: 52px;
+  margin-top: 44px;
   border-top: 1px solid var(--soft-line);
   border-bottom: 0;
+}
+
+.garmin-page .app-doc-summary > div:nth-child(3) {
+  grid-column: 1;
 }
 
 .garmin-page .spark-footer {
@@ -1191,12 +1377,19 @@ ul {
 }
 
 .garmin-face-media {
-  padding: 24px 24px 16px;
+  position: relative;
+  padding: 36px 28px 28px;
   border-bottom: 1px solid var(--soft-line);
-  background: #f7f7f7;
+  background: #f4f4f2;
   display: flex;
   justify-content: center;
   align-items: center;
+}
+
+.garmin-face-media .garmin-face-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
 }
 
 .garmin-face-cover {
@@ -1205,6 +1398,7 @@ ul {
   max-width: 240px;
   aspect-ratio: 1 / 1;
   height: auto;
+  border: 1px solid rgba(0, 0, 0, 0.08);
   border-radius: 7px;
   object-fit: cover;
 }
@@ -1252,6 +1446,14 @@ ul {
   .garmin-face-trigger:hover .garmin-face-cover {
     transform: none;
   }
+}
+
+.garmin-face-soon {
+  background: #e9e9e6;
+  border-color: #e9e9e6;
+  color: var(--soft);
+  cursor: default;
+  pointer-events: none;
 }
 
 .garmin-face-trigger::-webkit-details-marker {
@@ -1370,6 +1572,10 @@ ul {
 @media (max-width: 720px) {
   .garmin-face-list {
     grid-template-columns: 1fr;
+  }
+
+  .garmin-page .app-doc-summary > div:nth-child(3) {
+    grid-column: auto;
   }
 
   .garmin-page .app-doc-summary {
