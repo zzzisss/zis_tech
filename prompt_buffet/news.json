@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "prompt-buffet-1.2.2",
+      "kind": "update",
+      "title": {
+        "zh-Hant": "1.2.2：Pro 同步與特殊主題",
+        "en": "1.2.2: Pro sync and themes"
+      },
+      "body": {
+        "zh-Hant": "Prompt Buffet Pro 提供一次買斷的 iCloud 同步與點點、方格主題。原有本機功能繼續使用，同步由你自行開啟。\n\n新增「最新消息」，方便查看功能更新與使用技巧。",
+        "en": "Prompt Buffet Pro adds optional iCloud sync and special themes with a one-time purchase. Latest News keeps updates and tips in one place."
+      },
+      "publishedAt": "2026-12-10T00:00:00+08:00",
+      "minimumAppVersion": "1.2.2",
+      "action": "pro"
+    }
+  ]
+}
